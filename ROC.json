@@ -395,24 +395,29 @@
                     "enabled": true
                 },
                 {
-                    "text": "WIND SHEAR ADVZYS IN EFCT.",
+                    "text": "USE MODE C ON ALL SURFACES.",
                     "ordinal": 2,
+                    "enabled": true
+                },
+                {
+                    "text": "WIND SHEAR ADVZYS IN EFCT.",
+                    "ordinal": 3,
                     "weatherCondition": "windshear OR wx includes TS OR gust >= 30kt",
                     "enabled": true
                 },
                 {
                     "text": "RY 10/28 CLSD.",
-                    "ordinal": 3,
-                    "enabled": false
-                },
-                {
-                    "text": "RY 04/22 CLSD.",
                     "ordinal": 4,
                     "enabled": false
                 },
                 {
-                    "text": "RY 07/25 CLSD.",
+                    "text": "RY 04/22 CLSD.",
                     "ordinal": 5,
+                    "enabled": false
+                },
+                {
+                    "text": "RY 07/25 CLSD.",
+                    "ordinal": 6,
                     "enabled": false
                 }
             ]
